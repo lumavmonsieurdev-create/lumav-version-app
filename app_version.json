@@ -3,27 +3,28 @@
   "url": "https://lumavmonsieurdev-create.github.io/lumav-site/",
   "source": "https://github.com/lumavmonsieurdev-create/lumav-app/releases/download/lumav-1.0.0-setup/lumav-1.0.0-setup.exe",
   "notes": "
-LumaV — Version 1.0.0 (Windows)
-
-Bienvenue dans la toute première version officielle de LumaV pour Windows.
-Cette version initiale (v1.0.0) pose les fondations d'une expérience multimédia moderne, fluide et sans compromis. Conçu dès le départ pour offrir une lecture fiable et réactive, LumaV s'adresse à celles et ceux qui recherchent un environnement stable, épuré et performant pour profiter de leurs contenus audiovisuels au quotidien.
-
-Ce que marque cette première version
-
-• Une architecture solide et native : Optimisée pour l'environnement Windows afin de garantir une exécution rapide, une consommation maîtrisée des ressources système et une excellente réactivité, même avec des fichiers volumineux.
-• Une interface pensée pour l'essentiel : Un design sobre et intuitif qui met vos médias au premier plan, sans encombrement visuel ni fonctionnalités superflues.
-• Polyvalence et compatibilité : Prise en charge des formats audio et vidéo les plus courants pour une lecture immédiate, sans nécessiter de configurations complexes.
-• Stabilité éprouvée : Chaque composant de cette version 1.0.0 a été assemblé pour offrir une base saine, prête à accueillir les futures évolutions du logiciel.
-
-Informations techniques
-
-• Application : LumaV
-• Version : 1.0.0 (Initial Release)
-• Plateforme : Windows (64-bit)
-• Taille de l'archive / installateur : ~300 Mo
-
-Remerciements et retours
-
-Le lancement d'une version 1.0.0 représente l'aboutissement d'une première étape majeure, mais ce n'est que le début. Vos retours d'expérience, suggestions d'amélioration et signalements techniques sont essentiels pour façonner les prochaines mises à jour de LumaV.
-Merci de faire partie des premiers utilisateurs à adopter LumaV."
+              LumaV — Version 1.0.0 (Windows)
+              
+              Bienvenue dans la toute première version officielle de LumaV pour Windows.
+              Cette version initiale (v1.0.0) pose les fondations d'une expérience multimédia moderne, fluide et sans compromis. Conçu dès le départ pour offrir une lecture fiable et réactive, LumaV s'adresse à celles et ceux qui recherchent un environnement stable, épuré et performant pour profiter de leurs contenus audiovisuels au quotidien.
+              
+              Ce que marque cette première version
+              
+              • Une architecture solide et native : Optimisée pour l'environnement Windows afin de garantir une exécution rapide, une consommation maîtrisée des ressources système et une excellente réactivité, même avec des fichiers volumineux.
+              • Une interface pensée pour l'essentiel : Un design sobre et intuitif qui met vos médias au premier plan, sans encombrement visuel ni fonctionnalités superflues.
+              • Polyvalence et compatibilité : Prise en charge des formats audio et vidéo les plus courants pour une lecture immédiate, sans nécessiter de configurations complexes.
+              • Stabilité éprouvée : Chaque composant de cette version 1.0.0 a été assemblé pour offrir une base saine, prête à accueillir les futures évolutions du logiciel.
+              
+              Informations techniques
+              
+              • Application : LumaV
+              • Version : 1.0.0 (Initial Release)
+              • Plateforme : Windows (64-bit)
+              • Taille de l'archive / installateur : ~300 Mo
+              
+              Remerciements et retours
+              
+              Le lancement d'une version 1.0.0 représente l'aboutissement d'une première étape majeure, mais ce n'est que le début. Vos retours d'expérience, suggestions d'amélioration et signalements techniques sont essentiels pour façonner les prochaines mises à jour de LumaV.
+              Merci de faire partie des premiers utilisateurs à adopter LumaV.
+              "
 }
